@@ -54,6 +54,18 @@ La distribución de los ambientes es una adaptación para el videojuego. El reco
 | Abrir la mochila | I o botón Mochila | Botón Mochila |
 | Pausar y acceder al guardado | Escape | Botón de pausa |
 
+## Editar y probar los escenarios
+
+Las 69 escenas de `Assets/Scenes/MapasEditables` permiten revisar y editar los mapas en la pestaña Scene. Abre una y pulsa Play para probarla con el personaje, la cámara y la interfaz de la partida. Al detener Play se vuelve a la escena editable; realiza y guarda tus ediciones fuera de Play.
+
+El modo de prueba solo se activa en el editor y desde esa carpeta. La campaña sigue iniciándose en `MenuPrincipal` y las exportaciones siguen incluyendo únicamente `MenuPrincipal` y `Nivel01`. Las ediciones de estas copias no se incorporan automáticamente a la campaña ni a los ejecutables.
+
+Se pueden probar cambios de decoración, sprites, colores, textos y baldosas. Las puertas, los puzzles, las rutas de NPC y los límites de circulación conservan su lógica en el generador; cambiar su distribución requiere ajustar también el código. Los objetos nuevos no reciben colisiones ni interacciones automáticamente. Consulta [las instrucciones de los mapas](Assets/Scenes/MapasEditables/LEEME.txt).
+
+- `Tools → Backfranz → Escenas → Añadir inicio del jugador`: crea un marcador para elegir el inicio de la prueba.
+- `Tools → Backfranz → Pruebas → Mapa editable`: comprueba la zona, la escenografía, el movimiento, la pausa y la reanudación. La revisión de planta baja comprobó 224 objetos estáticos.
+- `Tools → Backfranz → Escenas → Generar mapas editables`: reconstruye las copias y reemplaza sus ediciones; guarda una copia antes de regenerar.
+
 ## Windows y Android
 
 La [publicación Backfranz 1.0.1](https://github.com/Alexwuuu1/backfranz/releases/tag/v1.0.1) reúne las dos descargas y sus sumas SHA-256. La [página del juego](https://alexwuuu1.github.io/backfranz/#descargas) incluye instrucciones de inicio para cada plataforma.

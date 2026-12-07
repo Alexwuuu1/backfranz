@@ -89,7 +89,28 @@ namespace Backfranz.Playable
             var actor=CampusLook.Art(transform,"yamil-00",World.Entry(Entrance),new Vector2(.8f,1.2f),"Yamil");
             Player=actor.AddComponent<ExplorerMotor>();Player.world=World;Player.session=this;
             CreateHUD();
-            if (!RestoreRequestedSave())
+            if (EditableMapPreview.Active)
+            {
+                var selected = EditableMapPreview.Room;
+                Vector2? spawn = EditableMapPreview.Spawn.HasValue ? EditableMapPreview.Spawn.Value + World.Offset(selected) : null;
+                Enter(selected, false, spawn);
+                if (!World.CanStand(Player.Position))
+                {
+                    var origin = Player.Position;
+                    bool found = false;
+                    for (int radius = 1; radius <= 24 && !found; radius++)
+                        for (int x = -radius; x <= radius && !found; x++)
+                            for (int y = -radius; y <= radius; y++)
+                            {
+                                var candidate = origin + new Vector2(x,y)*.5f;
+                                if (!World.CanStand(candidate)) continue;
+                                Player.transform.position = candidate; found = true; break;
+                            }
+                    SnapCamera();
+                }
+                Notify("Prueba del mapa · WASD para caminar · E para interactuar · Esc para pausar");
+            }
+            else if (!RestoreRequestedSave())
             {
                 Enter(Entrance);
                 BeginTutorial();

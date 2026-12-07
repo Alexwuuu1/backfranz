@@ -1,0 +1,350 @@
+﻿{
+    "origen": "CampusWorld",
+    "mapas": [
+        {
+            "id": 0,
+            "nombre": "Acceso exterior",
+            "escena": "Assets/Scenes/MapasEditables/00-Acceso-exterior.unity"
+        },
+        {
+            "id": 1,
+            "nombre": "PB · Pasillo",
+            "escena": "Assets/Scenes/MapasEditables/01-PB---Pasillo.unity"
+        },
+        {
+            "id": 2,
+            "nombre": "1 · Servicios",
+            "escena": "Assets/Scenes/MapasEditables/02-1---Servicios.unity"
+        },
+        {
+            "id": 3,
+            "nombre": "2 · Salud y cocina",
+            "escena": "Assets/Scenes/MapasEditables/03-2---Salud-y-cocina.unity"
+        },
+        {
+            "id": 4,
+            "nombre": "3 · Computación",
+            "escena": "Assets/Scenes/MapasEditables/04-3---Computación.unity"
+        },
+        {
+            "id": 5,
+            "nombre": "4 · Aulas",
+            "escena": "Assets/Scenes/MapasEditables/05-4---Aulas.unity"
+        },
+        {
+            "id": 6,
+            "nombre": "5 · Taller",
+            "escena": "Assets/Scenes/MapasEditables/06-5---Taller.unity"
+        },
+        {
+            "id": 7,
+            "nombre": "6 · Biblioteca",
+            "escena": "Assets/Scenes/MapasEditables/07-6---Biblioteca.unity"
+        },
+        {
+            "id": 8,
+            "nombre": "-1 · Subsuelo",
+            "escena": "Assets/Scenes/MapasEditables/08--1---Subsuelo.unity"
+        },
+        {
+            "id": 9,
+            "nombre": "PB · Pasillo",
+            "escena": "Assets/Scenes/MapasEditables/09-PB---Pasillo.unity"
+        },
+        {
+            "id": 10,
+            "nombre": "1 · Servicios",
+            "escena": "Assets/Scenes/MapasEditables/10-1---Servicios.unity"
+        },
+        {
+            "id": 11,
+            "nombre": "2 · Salud y cocina",
+            "escena": "Assets/Scenes/MapasEditables/11-2---Salud-y-cocina.unity"
+        },
+        {
+            "id": 12,
+            "nombre": "3 · Computación",
+            "escena": "Assets/Scenes/MapasEditables/12-3---Computación.unity"
+        },
+        {
+            "id": 13,
+            "nombre": "4 · Aulas",
+            "escena": "Assets/Scenes/MapasEditables/13-4---Aulas.unity"
+        },
+        {
+            "id": 14,
+            "nombre": "5 · Taller",
+            "escena": "Assets/Scenes/MapasEditables/14-5---Taller.unity"
+        },
+        {
+            "id": 15,
+            "nombre": "6 · Biblioteca",
+            "escena": "Assets/Scenes/MapasEditables/15-6---Biblioteca.unity"
+        },
+        {
+            "id": 17,
+            "nombre": "Financiero",
+            "escena": "Assets/Scenes/MapasEditables/17-Financiero.unity"
+        },
+        {
+            "id": 18,
+            "nombre": "Servicios Estudiantiles",
+            "escena": "Assets/Scenes/MapasEditables/18-Servicios-Estudiantiles.unity"
+        },
+        {
+            "id": 19,
+            "nombre": "Auditorio",
+            "escena": "Assets/Scenes/MapasEditables/19-Auditorio.unity"
+        },
+        {
+            "id": 20,
+            "nombre": "Game Room",
+            "escena": "Assets/Scenes/MapasEditables/20-Game-Room.unity"
+        },
+        {
+            "id": 21,
+            "nombre": "Café",
+            "escena": "Assets/Scenes/MapasEditables/21-Café.unity"
+        },
+        {
+            "id": 22,
+            "nombre": "Admisiones",
+            "escena": "Assets/Scenes/MapasEditables/22-Admisiones.unity"
+        },
+        {
+            "id": 24,
+            "nombre": "Financiero",
+            "escena": "Assets/Scenes/MapasEditables/24-Financiero.unity"
+        },
+        {
+            "id": 25,
+            "nombre": "Servicios Estudiantiles",
+            "escena": "Assets/Scenes/MapasEditables/25-Servicios-Estudiantiles.unity"
+        },
+        {
+            "id": 26,
+            "nombre": "Auditorio",
+            "escena": "Assets/Scenes/MapasEditables/26-Auditorio.unity"
+        },
+        {
+            "id": 27,
+            "nombre": "Game Room",
+            "escena": "Assets/Scenes/MapasEditables/27-Game-Room.unity"
+        },
+        {
+            "id": 28,
+            "nombre": "Café",
+            "escena": "Assets/Scenes/MapasEditables/28-Café.unity"
+        },
+        {
+            "id": 29,
+            "nombre": "Admisiones",
+            "escena": "Assets/Scenes/MapasEditables/29-Admisiones.unity"
+        },
+        {
+            "id": 30,
+            "nombre": "Gradas centrales",
+            "escena": "Assets/Scenes/MapasEditables/30-Gradas-centrales.unity"
+        },
+        {
+            "id": 31,
+            "nombre": "Gradas del auditorio",
+            "escena": "Assets/Scenes/MapasEditables/31-Gradas-del-auditorio.unity"
+        },
+        {
+            "id": 32,
+            "nombre": "Posgrado",
+            "escena": "Assets/Scenes/MapasEditables/32-Posgrado.unity"
+        },
+        {
+            "id": 33,
+            "nombre": "Caja",
+            "escena": "Assets/Scenes/MapasEditables/33-Caja.unity"
+        },
+        {
+            "id": 34,
+            "nombre": "Dirección de Carrera",
+            "escena": "Assets/Scenes/MapasEditables/34-Dirección-de-Carrera.unity"
+        },
+        {
+            "id": 35,
+            "nombre": "Cocina de prácticas",
+            "escena": "Assets/Scenes/MapasEditables/35-Cocina-de-prácticas.unity"
+        },
+        {
+            "id": 36,
+            "nombre": "Sala de Simulación",
+            "escena": "Assets/Scenes/MapasEditables/36-Sala-de-Simulación.unity"
+        },
+        {
+            "id": 37,
+            "nombre": "Histología y Fisiología",
+            "escena": "Assets/Scenes/MapasEditables/37-Histología-y-Fisiología.unity"
+        },
+        {
+            "id": 38,
+            "nombre": "Laboratorio PC",
+            "escena": "Assets/Scenes/MapasEditables/38-Laboratorio-PC.unity"
+        },
+        {
+            "id": 39,
+            "nombre": "Sala Mac",
+            "escena": "Assets/Scenes/MapasEditables/39-Sala-Mac.unity"
+        },
+        {
+            "id": 40,
+            "nombre": "Streaming",
+            "escena": "Assets/Scenes/MapasEditables/40-Streaming.unity"
+        },
+        {
+            "id": 41,
+            "nombre": "Fotografía",
+            "escena": "Assets/Scenes/MapasEditables/41-Fotografía.unity"
+        },
+        {
+            "id": 42,
+            "nombre": "Sonido",
+            "escena": "Assets/Scenes/MapasEditables/42-Sonido.unity"
+        },
+        {
+            "id": 43,
+            "nombre": "Sala Jurídica",
+            "escena": "Assets/Scenes/MapasEditables/43-Sala-Jurídica.unity"
+        },
+        {
+            "id": 44,
+            "nombre": "Cámara Gesell",
+            "escena": "Assets/Scenes/MapasEditables/44-Cámara-Gesell.unity"
+        },
+        {
+            "id": 45,
+            "nombre": "Aula 4A",
+            "escena": "Assets/Scenes/MapasEditables/45-Aula-4A.unity"
+        },
+        {
+            "id": 46,
+            "nombre": "Aula de grupos",
+            "escena": "Assets/Scenes/MapasEditables/46-Aula-de-grupos.unity"
+        },
+        {
+            "id": 47,
+            "nombre": "Taller",
+            "escena": "Assets/Scenes/MapasEditables/47-Taller.unity"
+        },
+        {
+            "id": 48,
+            "nombre": "Sala de lectura",
+            "escena": "Assets/Scenes/MapasEditables/48-Sala-de-lectura.unity"
+        },
+        {
+            "id": 49,
+            "nombre": "Baños",
+            "escena": "Assets/Scenes/MapasEditables/49-Baños.unity"
+        },
+        {
+            "id": 50,
+            "nombre": "Posgrado",
+            "escena": "Assets/Scenes/MapasEditables/50-Posgrado.unity"
+        },
+        {
+            "id": 51,
+            "nombre": "Caja",
+            "escena": "Assets/Scenes/MapasEditables/51-Caja.unity"
+        },
+        {
+            "id": 52,
+            "nombre": "Dirección de Carrera",
+            "escena": "Assets/Scenes/MapasEditables/52-Dirección-de-Carrera.unity"
+        },
+        {
+            "id": 53,
+            "nombre": "Cocina de prácticas",
+            "escena": "Assets/Scenes/MapasEditables/53-Cocina-de-prácticas.unity"
+        },
+        {
+            "id": 54,
+            "nombre": "Sala de Simulación",
+            "escena": "Assets/Scenes/MapasEditables/54-Sala-de-Simulación.unity"
+        },
+        {
+            "id": 55,
+            "nombre": "Histología y Fisiología",
+            "escena": "Assets/Scenes/MapasEditables/55-Histología-y-Fisiología.unity"
+        },
+        {
+            "id": 56,
+            "nombre": "Laboratorio PC",
+            "escena": "Assets/Scenes/MapasEditables/56-Laboratorio-PC.unity"
+        },
+        {
+            "id": 57,
+            "nombre": "Sala Mac",
+            "escena": "Assets/Scenes/MapasEditables/57-Sala-Mac.unity"
+        },
+        {
+            "id": 58,
+            "nombre": "Streaming",
+            "escena": "Assets/Scenes/MapasEditables/58-Streaming.unity"
+        },
+        {
+            "id": 59,
+            "nombre": "Fotografía",
+            "escena": "Assets/Scenes/MapasEditables/59-Fotografía.unity"
+        },
+        {
+            "id": 60,
+            "nombre": "Sonido",
+            "escena": "Assets/Scenes/MapasEditables/60-Sonido.unity"
+        },
+        {
+            "id": 61,
+            "nombre": "Sala Jurídica",
+            "escena": "Assets/Scenes/MapasEditables/61-Sala-Jurídica.unity"
+        },
+        {
+            "id": 62,
+            "nombre": "Cámara Gesell",
+            "escena": "Assets/Scenes/MapasEditables/62-Cámara-Gesell.unity"
+        },
+        {
+            "id": 63,
+            "nombre": "Aula 4A",
+            "escena": "Assets/Scenes/MapasEditables/63-Aula-4A.unity"
+        },
+        {
+            "id": 64,
+            "nombre": "Aula de grupos",
+            "escena": "Assets/Scenes/MapasEditables/64-Aula-de-grupos.unity"
+        },
+        {
+            "id": 65,
+            "nombre": "Taller",
+            "escena": "Assets/Scenes/MapasEditables/65-Taller.unity"
+        },
+        {
+            "id": 66,
+            "nombre": "Sala de lectura",
+            "escena": "Assets/Scenes/MapasEditables/66-Sala-de-lectura.unity"
+        },
+        {
+            "id": 67,
+            "nombre": "Baños",
+            "escena": "Assets/Scenes/MapasEditables/67-Baños.unity"
+        },
+        {
+            "id": 68,
+            "nombre": "Cabina",
+            "escena": "Assets/Scenes/MapasEditables/68-Cabina.unity"
+        },
+        {
+            "id": 69,
+            "nombre": "Cabina",
+            "escena": "Assets/Scenes/MapasEditables/69-Cabina.unity"
+        },
+        {
+            "id": 70,
+            "nombre": "Galería de servicio",
+            "escena": "Assets/Scenes/MapasEditables/70-Galería-de-servicio.unity"
+        }
+    ]
+}

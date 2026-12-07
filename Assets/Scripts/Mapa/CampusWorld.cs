@@ -60,7 +60,7 @@ namespace Backfranz.Playable
         // Carga bajo demanda. Construye la zona la primera vez y activa únicamente la zona solicitada.
         public void Show(int room)
         {
-            if(rooms[room]==null)Build(room);
+            if(rooms[room]==null){Build(room);ApplyEditablePreview(room);}
             for(int i=0;i<rooms.Length;i++)if(rooms[i]!=null)rooms[i].Root.SetActive(i==room);
         }
         static bool TryDarkVariant(string asset)=>asset.StartsWith("mob-")||asset.StartsWith("escena-")||asset.StartsWith("pb-")||asset.StartsWith("tour-")||asset.StartsWith("campus-suelo-")||asset.StartsWith("campus-muro-")||asset.StartsWith("campus-prop-")||asset.StartsWith("campus-arq-")||asset.StartsWith("campus-puerta-")||(asset.StartsWith("bloque-a-")&&!asset.StartsWith("bloque-a-item-"))||asset=="bookshelf"||asset=="desk"||asset=="chair"||asset=="plant"||asset=="elevator"||asset=="lamp"||asset=="lockers";
@@ -449,12 +449,17 @@ namespace Backfranz.Playable
                 }
             return !float.IsInfinity(distance);
         }
+        static void ReleaseGenerated(UnityEngine.Object resource)
+        {
+            if(Application.isPlaying)Destroy(resource);
+            else DestroyImmediate(resource);
+        }
         void OnDestroy()
         {
-            foreach(var tile in floorTiles.Values)Destroy(tile);
+            foreach(var tile in floorTiles.Values)ReleaseGenerated(tile);
             foreach(var sprite in wallSprites.Values){
-                Destroy(sprite.texture);
-                Destroy(sprite);
+                ReleaseGenerated(sprite.texture);
+                ReleaseGenerated(sprite);
             }
         }
     }

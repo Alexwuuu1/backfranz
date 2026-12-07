@@ -1,0 +1,11 @@
+MAPAS EDITABLES — PRUEBA EN UNITY
+
+Abre una escena de Assets/Scenes/MapasEditables y pulsa Play. Se inicia la partida real en esa zona, con Yamil, cámara, HUD, pausa y acceso al resto del recorrido. Detener Play vuelve al mapa editable.
+
+Puedes probar posiciones, escalas, sprites, colores y textos de objetos existentes, eliminar decoración, añadir decoración y pintar el Tilemap. Las colisiones de muebles existentes se ajustan por su superficie visual; comprueba cualquier cambio grande jugando. Los objetos nuevos son decoración y no reciben automáticamente colisión ni interacciones.
+
+Tools > Backfranz > Escenas > Añadir inicio del jugador crea un marcador que puedes mover para elegir dónde aparece Yamil. Sin marcador se usa la entrada habitual.
+
+Las puertas, ascensores, NPC de misión y puzzles conservan sus puntos de interacción definidos en CampusWorld y SessionFlow: no los muevas esperando que su lógica se traslade automáticamente. Cambiar el trazado de paredes o el suelo requiere revisar también los límites de circulación del generador. Este modo prueba la escena abierta; no publica las ediciones en la campaña de MenuPrincipal ni en los ejecutables.
+
+Haz cambios fuera de Play para conservarlos. No regeneres los mapas sin guardar una copia: Generar mapas editables reemplaza las escenas. Conserva sus recursos de Assets/MapasEditables/Recursos y los archivos .meta.
