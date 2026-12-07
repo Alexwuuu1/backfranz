@@ -1,3 +1,5 @@
+// Configura la importación de clips según su uso: ambiente, música o efecto.
+
 using System;
 using System.IO;
 using UnityEditor;

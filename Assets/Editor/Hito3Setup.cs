@@ -1,3 +1,5 @@
+// Contiene utilidades de editor para construir la interfaz del tercer hito.
+
 using System;
 using System.IO;
 using UnityEditor;
@@ -124,10 +126,10 @@ public static class Hito3Setup
     static GameObject Modal(string title,Transform parent)
     {
         var backdrop=Box(title+" · fondo modal",parent,0,0,1600,900,new Color(0,0,0,.75f));
-        // The returned content is inside a full screen raycast blocker; toggle both together.
+        // El contenido está dentro de una capa que intercepta pulsaciones; se activan juntos.
         var content=Box("Panel",backdrop.transform,350,125,900,650,ink);
         Label("Título",content.transform,title,45,35,810,60,34,amber);
-        // Modal children use a 900x650 local coordinate frame.
+        // Los elementos del panel usan un área local de 900 por 650.
         return content.gameObject;
     }
     static void Back(GameObject panel,BackfranzUI ui) {ButtonAt("Volver",panel.transform,55,550,790,60,ui.ClosePanel);}

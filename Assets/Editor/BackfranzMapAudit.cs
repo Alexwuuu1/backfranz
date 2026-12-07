@@ -1,3 +1,5 @@
+// Audita mapas, conexiones, posiciones transitables y distribución de personajes.
+
 using System;
 using System.Collections.Generic;
 using Backfranz.Playable;

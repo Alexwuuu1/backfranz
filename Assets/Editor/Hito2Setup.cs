@@ -1,3 +1,5 @@
+// Contiene utilidades del primer escenario y del controlador provisional.
+
 using System;
 using System.IO;
 using UnityEditor;
@@ -127,7 +129,7 @@ public static class Hito2Setup
 
     private static void RunOnce()
     {
-        // Hito 3 owns scene setup; never reopen or rebuild Nivel01 automatically.
+        // El tercer hito configura la escena y conserva Nivel01 sin reconstruirlo al iniciar.
         if (File.Exists("Assets/Scenes/MenuPrincipal.unity")) return;
         try
         {

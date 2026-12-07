@@ -1,3 +1,5 @@
+// Comprueba las escenas guardadas y el funcionamiento básico del flujo desde el editor.
+
 using System;
 using System.IO;
 using Backfranz.Playable;
@@ -6,7 +8,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Alex Joel: reproducible smoke checks against the actual saved scenes.
+// Alex Joel: comprobaciones reproducibles sobre las escenas guardadas.
 [InitializeOnLoad]
 public static class BackfranzSmoke
 {
@@ -20,7 +22,7 @@ public static class BackfranzSmoke
         SessionState.SetBool("Backfranz.Smoke",true);
         EditorApplication.isPlaying=true;
     }
-    // Validate the scenes actually committed by the team without rebuilding them.
+    // Valida las escenas entregadas por el equipo tal como están guardadas.
     public static void RunSaved()
     {
         UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/MenuPrincipal.unity");

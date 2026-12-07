@@ -17,7 +17,7 @@ La grabadora y la cuña se pueden recoger con **E** o con el botón táctil de i
 | Pisos 1–6 | P1 tiene una sala de espera quebrada. P2 usa corredores paralelos. P3 tiene un ramal de estudios. P4 separa los tramos de aulas y observación. P5 subdivide el fondo y la zona de Taller. P6 abre un eje central hacia lectura. La noche añade divisiones específicas. | Trabajar desde esa geometría, conservar la identidad de cada acceso y medir primero qué divisiones requieren cambios. |
 | Subsuelo y Galería | El subsuelo se divide por una reja. El fusible y el cuadro permiten abrirla. La Galería tiene luces de refugio, testigos y mecanismos. | Mejorar la lectura de la energía y del camino entre las referencias existentes. |
 
-Fuentes locales: [calle](../../../Assets/Scripts/Playable/World/CampusWorld.Street.cs), [planta baja](../../../Assets/Scripts/Playable/World/CampusWorld.Ground.cs), [pasillos y subsuelo](../../../Assets/Scripts/Playable/World/CampusWorld.cs), [interiores](../../../Assets/Scripts/Playable/World/CampusWorld.Rooms.cs), [desvíos nocturnos](../../../Assets/Scripts/Playable/World/CampusWorld.DarkHalls.cs) y [galería](../../../Assets/Scripts/Playable/World/CampusWorld.Gallery.cs).
+Fuentes locales: [calle](../../../Assets/Scripts/Mapa/CampusWorld_Calle.cs), [planta baja](../../../Assets/Scripts/Mapa/CampusWorld_PlantaBaja.cs), [pasillos y subsuelo](../../../Assets/Scripts/Mapa/CampusWorld.cs), [interiores](../../../Assets/Scripts/Mapa/CampusWorld_Interiores.cs), [desvíos nocturnos](../../../Assets/Scripts/Mapa/CampusWorld_PasillosNocturnos.cs) y [galería](../../../Assets/Scripts/Mapa/CampusWorld_Galeria.cs).
 
 ## Planta baja de día
 

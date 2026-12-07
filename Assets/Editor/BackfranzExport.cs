@@ -1,3 +1,5 @@
+// Comprueba el soporte de plataforma y compila las escenas de entrega para Windows o Android.
+
 using System.IO;
 using UnityEditor;
 using UnityEditor.Build.Reporting;

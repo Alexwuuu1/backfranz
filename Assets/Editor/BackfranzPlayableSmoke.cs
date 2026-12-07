@@ -1,3 +1,5 @@
+// Ejecuta recorridos reproducibles y comprueba sus resultados, incluida la persistencia.
+
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -39,6 +41,7 @@ public static class BackfranzPlayableSmoke
         if(!TestSave)throw new InvalidOperationException("RunFinaleSaved requires the isolated -backfranzSmokeSave slot.");
         Begin(true);
     }
+    // Abre la escena del menú y prepara el recorrido que se ejecutará en modo Play.
     static void Begin(bool finaleOnly,bool entranceOnly=false)
     {
         EditorSceneManager.OpenScene("Assets/Scenes/MenuPrincipal.unity");

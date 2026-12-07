@@ -2,7 +2,7 @@
 
 [![Yamil frente al Bloque A durante el apagón](site/media/campus-apagon.webp)](https://alexwuuu1.github.io/backfranz/)
 
-**[Landing y galería](https://alexwuuu1.github.io/backfranz/)** · **[Guía de código y defensa](Docs/Backfranz-Guia-de-codigo-y-defensa.pdf)** · **[Atlas del Bloque A](Docs/BloqueA/Rediseno/README.md)**
+**[Landing y galería](https://alexwuuu1.github.io/backfranz/)** · **[Guía de código y defensa](Docs/Indice-de-scripts.md)** · **[Atlas del Bloque A](Docs/BloqueA/Rediseno/README.md)**
 
 Backfranz es un juego 2D de exploración y terror universitario del **Grupo 64**. Yamil llega a su primer día de inducción en Unifranz La Paz. Un descenso en ascensor lo lleva a una versión alterada del Bloque A, donde deberá investigar, ayudar a otros estudiantes y resolver los mecanismos de evacuación.
 
@@ -78,14 +78,18 @@ La revisión del 26 de noviembre de 2026 completó **1.699 comprobaciones** del 
 | Carpeta | Contenido |
 |---|---|
 | `Assets/Scenes` | Menú principal y escena que aloja la partida |
-| `Assets/Scripts/Playable` | Controles, construcción de mapas, diálogos, inducción, puzzles y guardado |
-| `Assets/Scripts/UI` | Menús, opciones, audio y navegación |
+| `Assets/Scripts/Partida` | Reglas, diálogos, acertijos, guardado y finales |
+| `Assets/Scripts/Mapa` | Construcción de pisos, puertas, interiores y personajes |
+| `Assets/Scripts/Jugador` | Controles, movimiento y animación de Yamil |
+| `Assets/Scripts/Presentacion` | Menú, interfaz, gráficos y sonido |
 | `Assets/Resources/Backfranz` | Sprites, clips, mezclador y configuración cargados durante la partida |
 | `Assets/Editor` | Exportadores y verificadores de Unity |
 | `SourceAssets` | Fuentes ASE, generadores, manifiestos y atribuciones |
 | `Docs/BloqueA` | Recorrido, campaña y verificaciones actuales |
 | `Docs/Hito3` y `Docs/Hito4` | Documentación y evidencias de entregas anteriores |
 | `site` | Código de la landing, ilustraciones y capturas optimizadas para la web |
+
+La [guía del código](Docs/Indice-de-scripts.md) indica qué archivos y métodos abrir para explicar el menú, el movimiento, el mapa, la campaña y el guardado. Incluye la guía completa en PDF, una parte para cada integrante y una tabla con los nombres anteriores de los scripts.
 
 Las ramas `feature/hito3-alejandro`, `feature/hito3-cristopher`, `feature/hito3-galilea` y `feature/hito3-alexjoel` conservan los aportes individuales y su historial. `main` contiene la revisión jugable. Las carpetas generadas por Unity y los ejecutables se excluyen mediante `.gitignore`.
 

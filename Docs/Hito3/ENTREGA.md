@@ -14,5 +14,5 @@ Abrir Assets/Scenes/MenuPrincipal.unity y presionar Play. El menú cambia del ca
 - PRUEBAS.md: lista de verificaciones manuales.
 
 ## Organización del proyecto
-Assets/Scenes contiene las escenas; Assets/Scripts/UI contiene la lógica de interfaz; Assets/Art/UI/Backfranz contiene fondos, logotipo y fuente. El Canvas organiza botones, paneles y efectos visuales.
+Assets/Scenes contiene las escenas; Assets/Scripts/Presentacion contiene la lógica de interfaz; Assets/Art/UI/Backfranz contiene fondos, logotipo y fuente. El Canvas organiza botones, paneles y efectos visuales.
 La integración del equipo utiliza ramas individuales, develop y main. El historial del repositorio constituye la evidencia de control de versiones.

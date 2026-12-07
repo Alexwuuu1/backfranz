@@ -1,3 +1,5 @@
+// Aplica las opciones de importación de las texturas del juego desde el editor.
+
 using UnityEditor;
 using UnityEngine;
 
